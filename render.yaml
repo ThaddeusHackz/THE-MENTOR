@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: thementor-api
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server/node.mjs
+    envVars:
+      - { key: SUPABASE_URL, sync: false }
+      - { key: SUPABASE_SERVICE_ROLE_KEY, sync: false }
+      - { key: YOUTUBE_API_KEY, sync: false }
